@@ -1,49 +1,33 @@
-### 😊 Olá tudo bem? 😊 Hello, how are you?
+# Olá, eu sou o Jean Franco 👋
 
-### Seja bem vindo ao meu GitHub 👋😊 Welcome to my GitHub 👋😊
+Desenvolvedor backend em São Paulo, com mais de 4 anos de experiência em **Node.js, TypeScript e AWS**. Hoje atuo como full stack, com foco em backend.
 
-<div> 
-  <a href = "mailto:jnpefo@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/jeanpaternostre" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
- <a href="https://api.whatsapp.com/send?phone=5511971966793" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" target="_blank"></a>
-</div>
+[Portfólio](https://jnpefo.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/jean-paternostre) · [E-mail](mailto:jnpefo@gmail.com)
 
-##
+## No trabalho
 
- <div>
-  <a href="https://github.com/jnpefo">
-  <!--<img height="180em" src="https://github-readme-stats.vercel.app/api?username=jnpefo&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/> 
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jnpefo&layout=compact&langs_count=7&theme=tokyonight"/>-->
-</div>
- 
- 
- <div style="display: inline_block"><br>
-  <img align="center" alt="JN-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="JN-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="JN-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="JN-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="JN-GitHub" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg">
-  <img align="center" alt="JN-Mongo" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/mongodb/mongodb-original-wordmark.svg">
-  <img align="center" alt="JN-MySql" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg">
-  <img align="center" alt="JN-MySql" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original.svg">
-</div>
+O código destes projetos é das empresas, então conto aqui o que fiz:
 
-##
- 
-![Snake animation](https://github.com/jnpefo/jnpefo/blob/output/github-contribution-grid-snake.svg)
+- **Doocr.ai:** backend da análise de documentos com IA, que reduziu a verificação de 2 minutos para menos de 10 segundos.
+- **Cloud Laker:** data lake na AWS, com até 50% menos tempo de processamento.
+- **Projeto Carbono:** APIs e dashboards para monitorar emissões em mais de 500 fazendas.
 
-<!--
-  <img align="right" alt="Rafa-yoda" src="https://cdn.discordapp.com/attachments/795358919417397249/825430589581688872/hi.gif">
-**jnpefo/jnpefo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Código aberto para ver
 
-Here are some ideas to get you started:
+| Projeto | O que faz | Tecnologias |
+|---|---|---|
+| [API de leitura de medidores](https://github.com/jnpefo/testetecnico-desenvolvedor-shopper) | Lê o valor de medidores de água e gás a partir de uma foto | TypeScript, Express, Gemini, Docker, Vitest |
+| [Jogo de trivia](https://github.com/jnpefo/sd-08-project-trivia-react-redux) | Perguntas e respostas no navegador, feito em grupo | React, Redux |
+| [Chat em tempo real](https://github.com/jnpefo/sd-08-project-webchat) | Conversa em grupo, com usuários online e histórico (estudo de 2021) | Node.js, Socket.IO, MongoDB |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias
+
+- **Backend:** Node.js, TypeScript, Express, Fastify
+- **AWS:** Lambda, SQS, S3, API Gateway, CloudWatch, IAM, CDK
+- **Bancos de dados:** PostgreSQL, SQL Server, MongoDB
+- **Testes e entrega:** Jest, Vitest, Docker, Kubernetes, Azure DevOps
+- **Frontend:** React, Vue.js
+
+---
+
+**In English:** Backend developer based in São Paulo, Brazil, with over 4 years of experience in Node.js, TypeScript and AWS. I currently work as a full stack developer, with a focus on backend.
