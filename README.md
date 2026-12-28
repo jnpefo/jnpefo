@@ -6,7 +6,7 @@ Desenvolvedor backend em São Paulo, com mais de 4 anos de experiência em **Nod
 
 ## No trabalho
 
-O código destes projetos é das empresas, então conto aqui o que fiz:
+A maior parte do meu trabalho fica em repositórios privados das empresas, muitos deles no Azure DevOps, por isso não aparece nas contribuições daqui. Conto então o que fiz:
 
 - **Doocr.ai:** backend da análise de documentos com IA, que reduziu a verificação de 2 minutos para menos de 10 segundos.
 - **Cloud Laker:** data lake na AWS, com até 50% menos tempo de processamento.
@@ -30,7 +30,7 @@ O código destes projetos é das empresas, então conto aqui o que fiz:
 
 ---
 
-**In English:** Backend developer based in São Paulo, Brazil, with over 4 years of experience in Node.js, TypeScript and AWS. I currently work as a full stack developer, with a focus on backend.
+**In English:** Backend developer based in São Paulo, Brazil, with over 4 years of experience in Node.js, TypeScript and AWS. I currently work as a full stack developer, with a focus on backend. Most of my professional work lives in private company repositories.
 
 ---
 
